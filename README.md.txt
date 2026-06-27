@@ -90,5 +90,5 @@ Integration with cloud services for continuous learning
 
 👨‍💻 Developed By
 
-Shubham Ugale
+Aman Shaikh
 Machine Learning  Project — 2025
